@@ -1,6 +1,6 @@
 :root {
     --primaryText: #fff;
-    --secondaryText: #ff015e;
+    --secondaryText: #ffffff;
     --primary: (rgba(55, 97, 33, 1));
     --secondary: rgba(55, 97, 33, 1); 
     --buttonHover: rgba(55, 97, 33, 1);
@@ -165,7 +165,7 @@ img {
     align-items: center;
     justify-content: center;
     padding: 0;
-    margin: .5em auto 1.5em auto;
+    margin: .5em auto 0 auto;
     text-decoration: none;
     color: inherit;
     height: 2em;
